@@ -2,7 +2,7 @@
 
 | Metric | Value |
 |:---|:---:|
-| Public Repos | null |
-| Followers | null |
-| Following | null |
-| Updated | 2026-12-15 |
+| Public Repos | 7 |
+| Followers | 2 |
+| Following | 1 |
+| Updated | 2026-12-21 |
